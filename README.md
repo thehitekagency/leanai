@@ -18,4 +18,4 @@ LeanAI recognises meals from a photo in seconds and tracks calories and macros w
 - Organic downloads grew steadily within the first six weeks of launch, without heavy paid ad spend
 
 ---
-Project by [The Hitek Agency](https://thehitekagency.com) — a Houston-based software development company.
+Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company.
